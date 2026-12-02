@@ -1,0 +1,23 @@
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*~
+
+# 用户数据：文档 / 绘图工程文件与导出的 PDF
+*.ddjson
+*.pdf
+
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+*.log
+
+# 本地浏览器测试残留
+edge-*-profile*/
